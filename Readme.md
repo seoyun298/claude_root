@@ -1,1 +1,2 @@
 readmeclauderoot
+パソコンで編集
